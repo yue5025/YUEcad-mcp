@@ -1,0 +1,28 @@
+{
+    "server": {
+        "name": "CAD MCP 服务器",
+        "version": "3.0.0",
+        "description": "双后端架构：COM（AutoCAD/浩辰/中望）+ ezdxf（无头生成DXF）"
+    },
+    "backend": "auto",
+    "backends": {
+        "com": {
+            "type": "AutoCAD",
+            "startup_wait_time": 20,
+            "command_delay": 0.5
+        },
+        "ezdxf": {
+            "auto_save_on_close": true,
+            "default_filename": "cad_drawing.dxf"
+        }
+    },
+    "verify": {
+        "preview_before_execute": true,
+        "coordinate_tolerance": 0.01,
+        "max_nearby_entities": 5
+    },
+    "output": {
+        "directory": "./output",
+        "default_filename": "cad_drawing.dwg"
+    }
+}

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual env
+env/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project
+*.log
+*.msi
+*.dwg
+*.dxf
+*.png
+
+# 文档 (防止后续误加)
+docs/
+examples/
+规范文件/
+output/
+.learnings/
+.workbuddy/
